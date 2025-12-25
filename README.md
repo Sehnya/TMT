@@ -78,10 +78,7 @@ npm run dev
 ```
 
 ### Environment Variables
-The `.env` file is included in the repo. To configure:
-```
-VITE_GOOGLE_MAPS_KEY=your_google_maps_api_key
-```
+Google Maps API key is hardcoded for demo purposes. For production, use environment variables.
 
 ## API Endpoints
 

@@ -301,7 +301,7 @@ export default function App() {
               {todo.location && (
                 <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(todo.location)}`} target="_blank" rel="noopener noreferrer" style={{ display: 'block', marginTop: 10, borderRadius: 8, overflow: 'hidden', border: `1px solid ${borderColor}` }}>
                   <img
-                    src={`https://maps.googleapis.com/maps/api/staticmap?center=${encodeURIComponent(todo.location)}&zoom=14&size=300x80&scale=2&markers=color:red%7C${encodeURIComponent(todo.location)}&key=${import.meta.env.VITE_GOOGLE_MAPS_KEY || ''}`}
+                    src={`https://maps.googleapis.com/maps/api/staticmap?center=${encodeURIComponent(todo.location)}&zoom=14&size=300x80&scale=2&markers=color:red%7C${encodeURIComponent(todo.location)}&key=AIzaSyAySBpQ3ArfbdNuS1tWBWgZ2p4plyJWF4M`}
                     alt={todo.location}
                     style={{ width: '100%', height: 80, objectFit: 'cover', display: 'block' }}
                     onError={(e) => { (e.target as HTMLImageElement).style.display = 'none'; }}
