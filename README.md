@@ -45,14 +45,32 @@ A full-stack todo task management application built with .NET Core and React.
 - Node.js 18+
 - (Optional) Google Maps API key for location features
 
-### Backend
+### Quick Start
+```bash
+npm run setup    # Install all dependencies
+npm run dev      # Start API + Frontend + Health Monitor
+```
+
+### Available Commands
+| Command | Description |
+|---------|-------------|
+| `npm run setup` | Install backend and frontend dependencies |
+| `npm run dev` | Start all services concurrently |
+| `npm run api` | Start only the backend (port 5001) |
+| `npm run client` | Start only the frontend (port 5173) |
+| `npm run test` | Run the test suite |
+| `npm run check` | Run a one-time health check |
+
+### Manual Setup (Alternative)
+
+**Backend:**
 ```bash
 cd TodoApi
 dotnet restore
-dotnet watch run --urls "http://localhost:5001"  # Hot reload enabled
+dotnet watch run --urls "http://localhost:5001"
 ```
 
-### Frontend
+**Frontend:**
 ```bash
 cd todo-client
 npm install
@@ -60,7 +78,7 @@ npm run dev
 ```
 
 ### Environment Variables
-Create `todo-client/.env`:
+The `.env` file is included in the repo. To configure:
 ```
 VITE_GOOGLE_MAPS_KEY=your_google_maps_api_key
 ```

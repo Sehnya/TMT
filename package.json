@@ -5,7 +5,10 @@
     "dev": "concurrently -n api,client,health -c blue,green,yellow \"npm run api\" \"npm run client\" \"npm run health\"",
     "api": "cd TodoApi && dotnet watch run --urls=http://localhost:5001",
     "client": "cd todo-client && npm run dev",
-    "health": "sleep 5 && node tests/health-diagnostics.js --watch 60 --fix"
+    "health": "sleep 5 && node tests/health-diagnostics.js --watch 60 --fix",
+    "setup": "dotnet restore TodoApi && cd todo-client && npm install",
+    "test": "node tests/run-all-tests.js",
+    "check": "node tests/health-diagnostics.js"
   },
   "devDependencies": {
     "concurrently": "^8.2.0"
