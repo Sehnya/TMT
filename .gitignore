@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+TodoApi/bin/
+TodoApi/obj/
+todo-client/dist/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Environment
+.env
+todo-client/.env
+
+# IDE
+.vs/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

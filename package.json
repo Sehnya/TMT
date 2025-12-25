@@ -1,0 +1,13 @@
+{
+  "name": "todo-app",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n api,client,health -c blue,green,yellow \"npm run api\" \"npm run client\" \"npm run health\"",
+    "api": "cd TodoApi && dotnet watch run --urls=http://localhost:5001",
+    "client": "cd todo-client && npm run dev",
+    "health": "sleep 5 && node tests/health-diagnostics.js --watch 60 --fix"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
