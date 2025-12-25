@@ -11,9 +11,9 @@ todo-client/dist/
 *.db-shm
 *.db-wal
 
-# Environment
-.env
-todo-client/.env
+# Environment (exposed for demo purposes)
+# .env
+# todo-client/.env
 
 # IDE
 .vs/
